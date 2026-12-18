@@ -21,7 +21,7 @@
 
 ## $ whoami
 
-I'm **Mahi**, a Computer Science and Engineering student at **Premier University, Chittagong**.
+I'm **Mahi**, a Computer Science and Engineering student from Bangladesh
 
 I enjoy exploring the web, solving programming problems, and turning little ideas into things people can interact with. I'm learning by building, experimenting, and occasionally breaking things. 💻
 
